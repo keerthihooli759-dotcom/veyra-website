@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>VEYRA — Smarter Growth for Growing Businesses</title>
+
+<meta name="description" content="VEYRA helps growing businesses attract customers, respond faster, automate follow-ups and build lasting customer relationships.">
+
+<meta name="robots" content="index, follow">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  background:#f8fafc;
+  color:#101828;
+  line-height:1.6;
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+.container{
+  width:92%;
+  max-width:1120px;
+  margin:auto;
+}
+
+/* NAVBAR */
+
+nav{
+  height:76px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.logo{
+  font-size:24px;
+  font-weight:900;
+  letter-spacing:4px;
+}
+
+.nav-links{
+  display:flex;
+  gap:28px;
+  color:#667085;
+  font-size:14px;
+}
+
+.nav-links a:hover{
+  color:#101828;
+}
+
+.nav-button{
+  background:#101828;
+  color:white;
+  padding:11px 17px;
+  border-radius:9px;
+  font-size:14px;
+  font-weight:700;
+}
+
+/* HERO */
+
+.hero{
+  padding:100px 0 85px;
+  text-align:center;
+}
+
+.badge{
+  display:inline-block;
+  background:#eef2ff;
+  color:#344054;
+  padding:7px 14px;
+  border-radius:50px;
+  font-size:13px;
+  font-weight:700;
+  margin-bottom:22px;
+}
+
+.hero h1{
+  font-size:clamp(45px,7vw,76px);
+  line-height:1.02;
+  letter-spacing:-3px;
+  max-width:900px;
+  margin:auto;
+}
+
+.highlight{
+  background:linear-gradient(90deg,#101828,#667085);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+
+.hero p{
+  max-width:680px;
+  margin:25px auto;
+  color:#667085;
+  font-size:18px;
+}
+
+.buttons{
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:28px;
+}
+
+.button{
+  display:inline-block;
+  padding:14px 21px;
+  border-radius:10px;
+  font-weight:750;
+  transition:.2s;
+}
+
+.primary{
+  background:#101828;
+  color:white;
+}
+
+.primary:hover{
+  transform:translateY(-2px);
+  background:#1d2939;
+}
+
+.secondary{
+  background:white;
+  border:1px solid #e4e7ec;
+}
+
+.secondary:hover{
+  transform:translateY(-2px);
+}
+
+/* GENERAL */
+
+section{
+  padding:85px 0;
+}
+
+.section-title{
+  text-align:center;
+  font-size:40px;
+  letter-spacing:-1.5px;
+  margin-bottom:12px;
+}
+
+.section-description{
+  max-width:650px;
+  text-align:center;
+  color:#667085;
+  margin:0 auto 42px;
+}
+
+/* PROBLEM */
+
+.problem{
+  background:#101828;
+  color:white;
+  border-radius:25px;
+  padding:60px;
+}
+
+.problem h2{
+  font-size:38px;
+  letter-spacing:-1px;
+  max-width:650px;
+}
+
+.problem p{
+  color:#d0d5dd;
+  max-width:650px;
+  margin-top:14px;
+}
+
+.problems{
+  margin-top:32px;
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:13px;
+}
+
+.problem-item{
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.08);
+  padding:15px;
+  border-radius:11px;
+  color:#e4e7ec;
+}
+
+/* SERVICES */
+
+.services{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+
+.service{
+  background:white;
+  border:1px solid #e4e7ec;
+  border-radius:18px;
+  padding:28px;
+  transition:.25s;
+}
+
+.service:hover{
+  transform:translateY(-5px);
+  box-shadow:0 15px 35px rgba(16,24,40,.08);
+}
+
+.icon{
+  width:44px;
+  height:44px;
+  display:grid;
+  place-items:center;
+  border-radius:12px;
+  background:#f2f4f7;
+  font-size:21px;
+  margin-bottom:19px;
+}
+
+.service h3{
+  margin-bottom:8px;
+  font-size:18px;
+}
+
+.service p{
+  color:#667085;
+  font-size:14px;
+}
+
+/* PROCESS */
+
+.process{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:14px;
+}
+
+.step{
+  background:white;
+  border:1px solid #e4e7ec;
+  padding:25px;
+  border-radius:17px;
+}
+
+.number{
+  font-size:12px;
+  font-weight:800;
+  color:#98a2b3;
+}
+
+.step h3{
+  margin:8px 0;
+}
+
+.step p{
+  color:#667085;
+  font-size:13px;
+}
+
+/* TRUST */
+
+.trust-box{
+  background:white;
+  border:1px solid #e4e7ec;
+  border-radius:24px;
+  padding:45px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+}
+
+.trust-box h2{
+  font-size:38px;
+  letter-spacing:-1px;
+}
+
+.trust-box p{
+  color:#667085;
+  margin-top:12px;
+}
+
+.trust-item{
+  margin:13px 0;
+  color:#475467;
+}
+
+.trust-item strong{
+  color:#101828;
+}
+
+/* CTA */
+
+.cta{
+  background:#101828;
+  color:white;
+  border-radius:25px;
+  padding:60px 25px;
+  text-align:center;
+}
+
+.cta h2{
+  font-size:42px;
+  letter-spacing:-1.5px;
+}
+
+.cta p{
+  color:#d0d5dd;
+  max-width:650px;
+  margin:12px auto 27px;
+}
+
+/* FOOTER */
+
+footer{
+  padding:35px 0;
+  color:#98a2b3;
+  font-size:13px;
+  display:flex;
+  justify-content:space-between;
+}
+
+/* AI CHAT BUTTON */
+
+.chat-button{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  width:58px;
+  height:58px;
+  border:none;
+  border-radius:50%;
+  background:#101828;
+  color:white;
+  font-size:23px;
+  cursor:pointer;
+  box-shadow:0 10px 30px rgba(16,24,40,.25);
+  z-index:999;
+}
+
+/* CHAT WINDOW */
+
+.chat-window{
+  position:fixed;
+  right:20px;
+  bottom:90px;
+  width:min(360px,calc(100% - 30px));
+  height:500px;
+  background:white;
+  border:1px solid #e4e7ec;
+  border-radius:20px;
+  box-shadow:0 20px 60px rgba(16,24,40,.2);
+  display:none;
+  flex-direction:column;
+  overflow:hidden;
+  z-index:998;
+}
+
+.chat-header{
+  background:#101828;
+  color:white;
+  padding:17px 18px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.chat-title{
+  font-weight:800;
+}
+
+.chat-status{
+  font-size:11px;
+  color:#98a2b3;
+}
+
+.close-chat{
+  border:none;
+  background:none;
+  color:white;
+  font-size:20px;
+  cursor:pointer;
+}
+
+.chat-messages{
+  flex:1;
+  padding:16px;
+  overflow-y:auto;
+  background:#f8fafc;
+}
+
+.message{
+  max-width:85%;
+  padding:10px 13px;
+  border-radius:13px;
+  margin-bottom:10px;
+  font-size:14px;
+}
+
+.bot{
+  background:white;
+  border:1px solid #e4e7ec;
+  color:#344054;
+}
+
+.user{
+  background:#101828;
+  color:white;
+  margin-left:auto;
+}
+
+.quick-buttons{
+  display:flex;
+  gap:7px;
+  flex-wrap:wrap;
+  padding:10px 12px;
+  border-top:1px solid #e4e7ec;
+}
+
+.quick{
+  border:1px solid #d0d5dd;
+  background:white;
+  padding:7px 9px;
+  border-radius:8px;
+  cursor:pointer;
+  font-size:11px;
+}
+
+.chat-input{
+  display:flex;
+  border-top:1px solid #e4e7ec;
+}
+
+.chat-input input{
+  flex:1;
+  border:none;
+  outline:none;
+  padding:14px;
+  font:inherit;
+}
+
+.chat-input button{
+  width:55px;
+  border:none;
+  background:#101828;
+  color:white;
+  cursor:pointer;
+}
+
+/* MOBILE */
+
+@media(max-width:760px){
+
+  .nav-links{
+    display:none;
+  }
+
+  .hero{
+    padding:65px 0 55px;
+  }
+
+  .hero h1{
+    letter-spacing:-2px;
+  }
+
+  .hero p{
+    font-size:16px;
+  }
+
+  section{
+    padding:65px 0;
+  }
+
+  .section-title{
+    font-size:32px;
+  }
+
+  .services,
+  .process,
+  .trust-box{
+    grid-template-columns:1fr;
+  }
+
+  .problem{
+    padding:35px 24px;
+  }
+
+  .problem h2{
+    font-size:30px;
+  }
+
+  .problems{
+    grid-template-columns:1fr;
+  }
+
+  .trust-box{
+    padding:30px;
+  }
+
+  .trust-box h2{
+    font-size:30px;
+  }
+
+  .cta{
+    padding:45px 20px;
+  }
+
+  .cta h2{
+    font-size:32px;
+  }
+
+  footer{
+    flex-direction:column;
+    gap:8px;
+  }
+
+  .chat-window{
+    right:15px;
+    bottom:85px;
+    width:calc(100% - 30px);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+
+<nav>
+
+<a href="#" class="logo">VEYRA</a>
+
+<div class="nav-links">
+<a href="#solutions">Solutions</a>
+<a href="#process">How It Works</a>
+<a href="#trust">Why Veyra</a>
+</div>
+
+<a href="#contact" class="nav-button">Free Audit</a>
+
+</nav>
+
+</div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="container">
+
+<div class="badge">
+AI-powered growth for growing businesses
+</div>
+
+<h1>
+Turn more
+<span class="highlight">enquiries</span>
+into customers.
+</h1>
+
+<p>
+VEYRA helps businesses attract customers, respond faster,
+automate follow-ups and build stronger customer relationships.
+</p>
+
+<div class="buttons">
+
+<a href="#contact" class="button primary">
+Get a Free Business Audit
+</a>
+
+<a href="#solutions" class="button secondary">
+Explore Solutions
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROBLEM -->
+
+<section>
+
+<div class="container">
+
+<div class="problem">
+
+<h2>
+Every missed enquiry could be a missed customer.
+</h2>
+
+<p>
+Growing businesses often lose opportunities because enquiries
+arrive when nobody is available, follow-ups are forgotten,
+or customer information is scattered across different tools.
+</p>
+
+<div class="problems">
+
+<div class="problem-item">
+✕ Missed WhatsApp enquiries
+</div>
+
+<div class="problem-item">
+✕ Slow customer responses
+</div>
+
+<div class="problem-item">
+✕ Forgotten follow-ups
+</div>
+
+<div class="problem-item">
+✕ Poor review management
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section id="solutions">
+
+<div class="container">
+
+<h2 class="section-title">
+Built for business growth.
+</h2>
+
+<p class="section-description">
+We combine AI, automation and practical digital systems
+to help businesses manage customers better.
+</p>
+
+<div class="services">
+
+<div class="service">
+<div class="icon">🤖</div>
+<h3>AI Receptionist</h3>
+<p>
+Handle common questions and capture enquiries
+even when your team is busy.
+</p>
+</div>
+
+<div class="service">
+<div class="icon">💬</div>
+<h3>WhatsApp Automation</h3>
+<p>
+Automate confirmations, reminders and follow-ups
+so fewer potential customers disappear.
+</p>
+</div>
+
+<div class="service">
+<div class="icon">⭐</div>
+<h3>Review Growth</h3>
+<p>
+Build a consistent process for collecting and
+responding to customer reviews.
+</p>
+</div>
+
+<div class="service">
+<div class="icon">📊</div>
+<h3>Lead Dashboard</h3>
+<p>
+Understand where enquiries come from and
+which ones become real customers.
+</p>
+</div>
+
+<div class="service">
+<div class="icon">📱</div>
+<h3>Digital Growth</h3>
+<p>
+Build useful content and campaigns designed
+around real business goals.
+</p>
+</div>
+
+<div class="service">
+<div class="icon">🔁</div>
+<h3>Customer Follow-up</h3>
+<p>
+Stay connected with potential and existing
+customers at the right time.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROCESS -->
+
+<section id="process">
+
+<div class="container">
+
+<h2 class="section-title">
+Simple. Transparent. Measurable.
+</h2>
+
+<p class="section-description">
+We find the problem, build the solution and keep improving it.
+</p>
+
+<div class="process">
+
+<div class="step">
+<div class="number">01</div>
+<h3>Discover</h3>
+<p>
+Understand your business and identify
+where potential customers are being lost.
+</p>
+</div>
+
+<div class="step">
+<div class="number">02</div>
+<h3>Build</h3>
+<p>
+Create the right automation and
+customer-management system.
+</p>
+</div>
+
+<div class="step">
+<div class="number">03</div>
+<h3>Launch</h3>
+<p>
+Put the system into your team's
+everyday workflow.
+</p>
+</div>
+
+<div class="step">
+<div class="number">04</div>
+<h3>Improve</h3>
+<p>
+Measure results and continuously
+improve the customer experience.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- TRUST -->
+
+<section id="trust">
+
+<div class="container">
+
+<div class="trust-box">
+
+<div>
+
+<h2>Trust is earned.</h2>
+
+<p>
+VEYRA is built around honest communication,
+measurable work and long-term relationships.
+</p>
+
+</div>
+
+<div>
+
+<div class="trust-item">
+✓ <strong>No fake promises</strong> — only real results.
+</div>
+
+<div class="trust-item">
+✓ <strong>Clear communication</strong> — always know what we're doing.
+</div>
+
+<div class="trust-item">
+✓ <strong>Useful reporting</strong> — focus on customers, not vanity numbers.
+</div>
+
+<div class="trust-item">
+✓ <strong>Long-term partnerships</strong> — your growth matters to us.
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<div class="container">
+
+<div class="cta">
+
+<h2>
+Let's find your missed opportunities.
+</h2>
+
+<p>
+Tell us about your business and we'll identify
+where better customer management and automation
+could help.
+</p>
+
+<a
+href="mailto:hello@veyra.in?subject=VEYRA%20Free%20Business%20Audit"
+class="button secondary">
+Request a Free Audit
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+
+<footer class="container">
+
+<div>© 2026 VEYRA</div>
+
+<div>AI • Automation • Growth</div>
+
+</footer>
+
+
+<!-- AI CHAT -->
+
+<button
+class="chat-button"
+id="chatButton"
+aria-label="Open Veyra assistant">
+💬
+</button>
+
+
+<div class="chat-window" id="chatWindow">
+
+<div class="chat-header">
+
+<div>
+<div class="chat-title">VEYRA Assistant</div>
+<div class="chat-status">Here to help</div>
+</div>
+
+<button class="close-chat" id="closeChat">
+×
+</button>
+
+</div>
+
+
+<div class="chat-messages" id="chatMessages">
+
+<div class="message bot">
+Hi! 👋 I'm the VEYRA Assistant.<br><br>
+I can tell you about our services, how VEYRA works, who we help, or how to request a free business audit.
+</div>
+
+</div>
+
+
+<div class="quick-buttons">
+
+<button class="quick" data-question="What is Veyra?">
+What is VEYRA?
+</button>
+
+<button class="quick" data-question="What services do you provide?">
+Services
+</button>
+
+<button class="quick" data-question="Who do you help?">
+Who do you help?
+</button>
+
+<button class="quick" data-question="How much does it cost?">
+Pricing
+</button>
+
+</div>
+
+
+<div class="chat-input">
+
+<input
+id="chatInput"
+type="text"
+placeholder="Ask VEYRA..."
+autocomplete="off">
+
+<button id="sendButton">
+➤
+</button>
+
+</div>
+
+</div>
+
+
+<script>
+
+/* CHAT SYSTEM */
+
+const chatButton = document.getElementById("chatButton");
+const closeChat = document.getElementById("closeChat");
+const chatWindow = document.getElementById("chatWindow");
+const chatMessages = document.getElementById("chatMessages");
+const chatInput = document.getElementById("chatInput");
+const sendButton = document.getElementById("sendButton");
+const quickButtons = document.querySelectorAll(".quick");
+
+
+chatButton.addEventListener("click", function(){
+
+chatWindow.style.display = "flex";
+chatInput.focus();
+
+});
+
+
+closeChat.addEventListener("click", function(){
+
+chatWindow.style.display = "none";
+
+});
+
+
+function addMessage(text,type){
+
+const message = document.createElement("div");
+
+message.className = "message " + type;
+
+message.textContent = text;
+
+chatMessages.appendChild(message);
+
+chatMessages.scrollTop = chatMessages.scrollHeight;
+
+}
+
+
+function getAnswer(question){
+
+const q = question.toLowerCase();
+
+
+if(
+q.includes("what is veyra") ||
+q.includes("what do you do") ||
+q.includes("about")
+){
+
+return "VEYRA is a customer-growth company that helps growing businesses capture enquiries, respond faster, automate follow-ups and build stronger customer relationships.";
+
+}
+
+
+if(
+q.includes("service") ||
+q.includes("what can you") ||
+q.includes("offer")
+){
+
+return "Our solutions include AI reception, WhatsApp automation, review management, lead tracking, digital growth and customer follow-up.";
+
+}
+
+
+if(
+q.includes("who") ||
+q.includes("business") ||
+q.includes("help")
+){
+
+return "We are designed for customer-focused businesses such as clinics, salons, gyms, restaurants, tuition centres, real-estate businesses and other growing local businesses.";
+
+}
+
+
+if(
+q.includes("price") ||
+q.includes("cost") ||
+q.includes("pricing")
+){
+
+return "Our pricing depends on the business and the systems required. We prefer to understand your needs first instead of forcing every business into the same package. Request a free audit to discuss it.";
+
+}
+
+
+if(
+q.includes("audit") ||
+q.includes("contact") ||
+q.includes("start")
+){
+
+return "You can request a free business audit using the 'Request a Free Audit' button on this page. We'll start by understanding where your business may be losing enquiries.";
+
+}
+
+
+if(
+q.includes("whatsapp")
+){
+
+return "VEYRA can help businesses organise WhatsApp enquiries, confirmations, reminders and follow-ups so fewer potential customers are missed.";
+
+}
+
+
+if(
+q.includes("ai")
+){
+
+return "AI can help with repetitive customer questions, enquiry handling and follow-ups. VEYRA focuses on using AI where it genuinely improves the customer experience.";
+
+}
+
+
+return "That's a great question. I'm the first version of the VEYRA Assistant, so I can currently answer questions about VEYRA, our services, pricing, businesses we help and getting started. For anything else, request a free audit and our team can help.";
+}
+
+
+function sendMessage(){
+
+const text = chatInput.value.trim();
+
+if(!text){
+return;
+}
+
+addMessage(text,"user");
+
+chatInput.value = "";
+
+setTimeout(function(){
+
+const answer = getAnswer(text);
+
+addMessage(answer,"bot");
+
+},300);
+
+}
+
+
+sendButton.addEventListener("click",sendMessage);
+
+
+chatInput.addEventListener("keydown",function(event){
+
+if(event.key === "Enter"){
+
+sendMessage();
+
+}
+
+});
+
+
+quickButtons.forEach(function(button){
+
+button.addEventListener("click",function(){
+
+const question = button.dataset.question;
+
+addMessage(question,"user");
+
+setTimeout(function(){
+
+addMessage(getAnswer(question),"bot");
+
+},300);
+
+});
+
+});
+
+</script>
+
+</body>
+  </html>
